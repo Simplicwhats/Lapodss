@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090611">
+  <title>LAPODSS | Tecnologia em outro nível</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="js/config.js"></script><script defer src="js/loja.js"></script>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html"><span class="marca-simbolo">L</span><span>LAPODSS<span class="ponto">.</span><small>TECNOLOGIA EM OUTRO NÍVEL</small></span></a>
+  <nav><a href="#inicio">Início</a><a href="#catalogo">Catálogo</a><a href="#sobre">Sobre</a></nav>
+  <button class="carrinho" id="abrirCarrinho">Sacola <span id="contadorSacola">0</span></button>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-grade"></div><div class="hero-conteudo">
+      <div class="etiqueta"><i></i> TECNOLOGIA • ESTILO • INOVAÇÃO</div>
+      <h1>O FUTURO<br>ESTÁ <span>NAS SUAS</span><br>MÃOS.</h1>
+      <p>Descubra uma nova experiência em tecnologia. Produtos selecionados para acompanhar seu ritmo.</p>
+      <a class="botao-principal" href="#catalogo">EXPLORAR CATÁLOGO <b>↗</b></a>
+    </div>
+    <div class="orbita"><div class="anel anel-1"></div><div class="anel anel-2"></div><div class="anel anel-3"></div><div class="orbita-centro">L<span>+</span></div><div class="orbita-legenda">LAPODSS / EXPERIÊNCIA DIGITAL</div></div>
+    <div class="hero-rodape"><span>01 / TECNOLOGIA</span><span>DESLIZE PARA DESCOBRIR ↓</span><span>DESDE 2026</span></div>
+  </section>
+  <section class="faixa"><span>DESIGN INTELIGENTE</span><b>✳</b><span>TECNOLOGIA PARA VOCÊ</span><b>✳</b><span>INOVAÇÃO TODOS OS DIAS</span></section>
+  <section class="catalogo secao" id="catalogo">
+    <div class="cabecalho-secao"><div><div class="sobretitulo">NOSSA SELEÇÃO</div><h2>Explore o <span>catálogo.</span></h2></div><div class="busca"><span>⌕</span><input id="buscaProduto" placeholder="Buscar produto..."></div></div>
+    <div class="filtros" id="filtros"><button class="filtro ativo" data-categoria="todas">Todos</button></div>
+    <div id="gradeProdutos" class="grade-produtos"><div class="estado-vazio">Conectando ao catálogo...</div></div>
+  </section>
+  <section class="sobre secao" id="sobre"><div class="sobre-bloco"><div class="sobretitulo">SOBRE A LAPODSS</div><h2>Mais que produtos.<br><span>Uma experiência.</span></h2></div><p>A LAPODSS reúne tecnologia, praticidade e design em uma experiência de compra simples e moderna. Nosso catálogo é atualizado diretamente pela equipe.</p></section>
+</main>
+<footer><a class="marca" href="#"><span class="marca-simbolo">L</span><span>LAPODSS<span class="ponto">.</span><small>TECNOLOGIA EM OUTRO NÍVEL</small></span></a><span>© 2026 LAPODSS. Todos os direitos reservados.</span><a href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+
+<div class="sobreposicao" id="sobreposicao"></div>
+<aside class="gaveta" id="gavetaCarrinho"><div class="gaveta-topo"><h3>Sua sacola</h3><button id="fecharCarrinho" class="fechar">×</button></div><div id="itensCarrinho" class="itens-carrinho"><p class="estado-vazio">Sua sacola está vazia.</p></div><div class="gaveta-rodape"><div class="linha-total"><span>Subtotal</span><strong id="subtotalSacola">R$ 0,00</strong></div><p class="aviso">A finalização de pedidos e o pagamento serão disponibilizados em uma próxima etapa.</p><button class="botao-principal largura" disabled>FINALIZAÇÃO EM BREVE</button></div></aside>
+<div class="toast" id="toast"></div>
+</body></html>

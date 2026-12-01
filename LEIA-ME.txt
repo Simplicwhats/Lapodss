@@ -1,0 +1,29 @@
+# LAPODSS — Loja virtual
+
+## Arquivos
+- `index.html`: loja e catálogo público.
+- `admin.html`: painel administrativo (não há link público para ele).
+- `js/config.js`: URL e chave pública do Supabase.
+- `MIGRACAO_FOTOS.sql`: execute após o SQL principal para adicionar o campo da foto principal.
+
+## Configuração
+1. Abra `js/config.js`.
+2. Substitua `COLE_A_URL_DO_SEU_PROJETO` pela URL do Supabase.
+3. Substitua `COLE_SUA_CHAVE_PUBLICA_ANON` pela chave `anon`/publishable do projeto.
+4. No Supabase SQL Editor, execute `MIGRACAO_FOTOS.sql`.
+5. Confirme que o bucket `produtos` foi criado pelo SQL principal.
+6. Publique os arquivos em uma hospedagem estática (por exemplo, Cloudflare Pages ou Netlify).
+
+## Acesso administrativo
+- Abra `/admin.html`.
+- Entre com o e-mail e senha criados em Supabase Authentication.
+- O usuário precisa ter `app_metadata.role = "admin"`.
+- Nunca coloque a chave `service_role` no navegador.
+
+## Observações desta primeira versão
+- Catálogo público, pesquisa, filtros e sacola local estão implementados.
+- O painel tem cadastro/edição de produtos, imagem, custo, preço, estoque, categorias, frete, vendas manuais e resumo financeiro.
+- A sacola ainda não cria pedidos nem recebe pagamentos. Checkout/gateway ficam para a próxima etapa.
+- O registro manual de venda atualiza o estoque pelo painel. Para uso com múltiplos administradores simultâneos, recomendamos substituir a sequência de gravações por uma função SQL transacional (RPC).
+- O lucro mostrado é faturamento menos custo dos itens e custo do frete, antes de taxas, tributos e despesas gerais.
+- O painel é protegido por Supabase Auth + RLS; o endereço `/admin.html` não é uma barreira de segurança por si só.
