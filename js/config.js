@@ -2,7 +2,7 @@
 // Encontre em: Configurações do projeto > API.
 window.LAPODSS_CONFIG = {
   url: "https://iqwevxwwtuocpyvyrbzl.supabase.co",
-  anonKey: "sb_publishable_pMCLkcdpsXnxwQx2wL-WXw_cH0CNUWQ"
+  anonKey: "sb_secret_mAQCK0DWfIPw2LPD5TrXSA_uJeN2gJ-"
 };
 window.lapodssSupabase = null;
 document.addEventListener("DOMContentLoaded", () => {
